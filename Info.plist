@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>TonoTap</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.webdivs.TonoTap</string>
+	<key>CFBundleName</key>
+	<string>TonoTap</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSAccessibilityUsageDescription</key>
+	<string>Accessibility access is used to detect the global hotkey and to automatically paste the transcribed text into your active application, providing a seamless dictation experience.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>TonoTap requires microphone access to record your voice for real-time speech-to-text transcription. Audio is only recorded when you explicitly trigger the dictation via hotkey or the Start button.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>This app uses advanced AI models to recognize and transcribe your speech into text. Transcription is performed either locally on your device or via secure cloud-based providers as configured in your settings.</string>
+</dict>
+</plist>

@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Read-only token. This workflow uses no secrets, so it is safe to run on
+# pull requests from forks.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Lint, build and test
+    runs-on: xcode-27
+    timeout-minutes: 30
+    env:
+      # The Xcode the code is formatted with. `swift format` must give the same
+      # result here as on a contributor's Mac, so bump this together with a
+      # reformat when moving to a newer Xcode.
+      DEVELOPER_DIR: /Applications/Xcode_27.3.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Toolchain
+        run: swift --version
+      - name: Lint
+        run: swift format lint --strict --recursive --configuration .swift-format TonoTap Tests Package.swift
+      - name: Build
+        run: swift build
+      - name: Test
+        run: swift test

@@ -1,0 +1,79 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+# Stray lock files and system cache manifests
+_Users_*
+*.lock
+*.db
+TemporaryDirectory.*
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Build artifacts
+*.o
+*.a
+*.dylib
+*.framework
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+
+# IDEs and editors
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Cursor
+.cursor/
+
+# Playground
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager resolved
+# Uncomment if you want to ignore Package.resolved:
+# Package.resolved
+
+# Documentation build (if added later)
+docs/build/
+docs/node_modules/
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+# SPM / test temp dirs that appear at repo root
+TemporaryDirectory.*/
+
+# Graphify (generated knowledge graph)
+graphify-out/

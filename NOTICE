@@ -1,0 +1,18 @@
+TonoTap
+Copyright 2026 webdivs
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+This product uses third-party work. Full license texts are in
+THIRD_PARTY_NOTICES.md.
+
+- WhisperKit (argmax-oss-swift). Copyright (c) 2024 argmax, inc. MIT License.
+- swift-argument-parser. Copyright Apple Inc. and the Swift project authors.
+  Apache License 2.0. Pulled in by WhisperKit.
+- Provider brand marks in TonoTap/Views/Shared/ProviderBrand.swift. SVG path
+  data from LobeHub "lobe-icons". Copyright (c) 2023 LobeHub. MIT License.
+  The Inworld mark was drawn for this project.
+
+Product names and logos of speech-to-text providers are trademarks of their
+owners. They are shown only to identify the service a user connects to.
+TonoTap is not affiliated with, sponsored by, or endorsed by any of them.
